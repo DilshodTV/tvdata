@@ -10948,10 +10948,12 @@ EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo=" https://iptvx.one/icn/m2-ua.
 
 #EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://ont.by/static/article/big/index/N2zcGnxnrYnBTjFP.jpg",1Muz [RUS]
 http://rtmp.one.by:2200
-#EXTINF:-1 group-title="Muzika 🎙/🎸"" tvg-logo="https://ont.by/static/article/big/index/N2zcGnxnrYnBTjFP.jpg",1Muz HD [RUS]
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://ont.by/static/article/big/index/N2zcGnxnrYnBTjFP.jpg",1Muz HD [RUS]
 http://rtmp.one.by:2300
-#EXTINF:-1 group-title="Muzika 🎙/🎸"" tvg-logo="https://ont.by/static/article/big/index/N2zcGnxnrYnBTjFP.jpg",1Muz HD [Europa] 
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://ont.by/static/article/big/index/N2zcGnxnrYnBTjFP.jpg",1Muz HD [Europa] 
 http://rtmp.one.by:1300
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://iptvx.one/picons/magic-tv-bg.png",Magic TV
+https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 group-title="Muzika 🎙/🎸", India Muzic
 https://live20.bozztv.com/giatvplayout7/ushba-t4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Muzika 🎙/🎸",VF Музыкальный ресторан
