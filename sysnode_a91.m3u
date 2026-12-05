@@ -196,7 +196,7 @@ https://s7.iptv-24.net/1490/playlist.m3u8
 https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://imservice.kz/wp-content/uploads/2025/01/WhatsApp-Image-2022-12-05-at-14.09.19-1-1.jpeg",Qazaqstan International
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
-#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-id="xabar" tvg-logo="http://epg.one/img/2576.png" group-title="Казахстан | Қазақстан",Хабар HD KZ
+#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-id="xabar" tvg-logo="http://epg.one/img/2576.png",Хабар HD KZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2223/index.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.it999.ru/img/2578.png",Хабар 24
 https://s7.iptv-24.net/1408/index.m3u8
@@ -368,7 +368,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2219/inde
 
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-id="atyray" tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/atyray.png",Atyray
 
-#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img/7802.png" group-title="Казахстан | Қазақстан",Saryarqa KZ
+#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img/7802.png",Saryarqa KZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2222/index.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://i.ibb.co/P9V0532/Captura.png",Semei
 
