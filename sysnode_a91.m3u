@@ -258,26 +258,26 @@ http://146.120.213.172:8086/0.m3u8
 http://77.235.31.197:8082/0.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kM2-6LYcIMOEXglU-s7psZ1jupyuWtjrQo2FYdxQ=s900-c-k-c0x00ffffff-no-rj",Marva TV KG 
 http://77.235.26.137:8086/0.m3u8
-#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://iptv-content.rv77.pw/logos/24452.png",Q Sport.KG HD
-
+#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img/5891.png",Q Sport.KG HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/15238/index.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://iptvx.one/picons/sport-plus-kz.png",Sport+ Qazaqstan
 
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://iptvx.one/picons/q-football-kz.png",Q Football HD 
 
-#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img2/5891.png",Q Arena
-
+#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img/7235.png",Q Arena HD KZ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/20061/index.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/kazakhstan.png",Qazaqstan Sport
 
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://kt.server-img.lfstrm.tv/images/channel_logos/logo_5d385e7355153152ba34f5f2.png",Qazsport HD KZ
 http://cdntv.online/high/kf28bzwndi/1143.m3u8
-#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://kt.server-img.lfstrm.tv/images/channel_logos/logo_64507c71071b52869ab93ab3.png" catchup-days="0", Q League HD KZ
-
+#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img/7236.png", Q League HD KZ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/20062/index.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://i.postimg.cc/RVZGp3Yg/unnamed.jpg",Setanta Qazaqstan 
 http://cdntv.online/high/kf28bzwndi/1187.m3u8
-#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://kt.server-img.lfstrm.tv/images/channel_logos/logo_5f9984549e0766c2417d4076.png",Setanta Sports 1 KZ
-
-#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://kt.server-img.lfstrm.tv/images/channel_logos/logo_5f9984649e0766c2417d4079.png" catchup-days="0", Setanta Sports 2 HD KZ
-
+#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img/7238.png",Setanta Sports 1 KZ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/16026/index.m3u8
+#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img/7239.png",Setanta Sports 2 HD KZ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/16025/index.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2023/08/11090848/Setanta-Sports-Boiler-Plate-Revised-Logo.jpg",Setanta Sport+KZ
 
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://iptvx.one/picons/q-live1-kz.png",Q Live 1 HD
@@ -2254,17 +2254,25 @@ https://s7.iptv-24.net/1263/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Setanta Sports 2 HD
 https://s7.iptv-24.net/1264/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://i.postimg.cc/qMb6r3tT/feb5d74c-4901-4fef-b20e-f152bcdb9100.jpg",Setanta 1 Ukraina
-
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/15183/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://i.postimg.cc/qMb6r3tT/feb5d74c-4901-4fef-b20e-f152bcdb9100.jpg",Setanta 2 Ukraina
 
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://viasat.com.ua/uploads/images/setanta_plus_450x310.png",Setanta + Ukraine
-
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/15184/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://s06.wsbof.com:8080/streams/setanta-sport-premium-ua-hd.png",Setanta Premium HD
 
-#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://setantasports.com/wp-content/uploads/2025/12/Pravila-Konkursa-RePlay-The-Year-1.png",Setanta Moldova HD
-
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/6806.png",Setanta Sports 1 Грузия
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/7169/index.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/6805.png",Setanta Sports 2 Грузия
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/7168/index.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆"  tvg-logo="http://epg.one/img/7783.png",Setanta Sports 3 Грузия
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2209/index.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/7244.png",Setanta Moldova HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/20074/index.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/6861.png",Setanta Baltic 1 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/32014/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://s06.wsbof.com:8080/streams/megogo-sport-ua-hd.png",MEGOGO Спорт HD
-
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/31612/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Megogo Футбол 1 HD
 
 #EXTINF:-1 group-title="Sport_TV 🏆",Megogo Футбол 2 HD
@@ -2274,13 +2282,13 @@ https://s7.iptv-24.net/1264/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Megogo Гонг HD
 
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/epg/1833.png?v1744706916", Окко.Прайм Спорт
-
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/20135/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/ico/okko-football.png", Окко Футбол HD
-
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/6554/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/epg/2037.png?v1773512349", Окко Чемпионат
 
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/ico/okko-sport.png", Окко Спорт HD
-
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/20138/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://static.tildacdn.pro/tild3733-6564-4336-a430-383533323231/_.jpg", Online TV
 
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/ico/upl.png", UPL.TV HD
@@ -2300,13 +2308,15 @@ https://s7.iptv-24.net/1264/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/ico/dynamo-kyiv-tv.png", Dynamo Kyiv TV
 
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://i.imgur.com/pEuaZVx.png",Футбол HD
-
-#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="tvg-logo="http://epg.one/img2/4679.png".png" ,Мяч
-
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/5050/index.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/4679.png".png" ,Мяч HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/10058/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/Th4fAVAZeCJWRcKoLW7koA_96x96.png",Realmadrid TV
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://i.pinimg.com/originals/1d/ed/56/1ded56de6c3762428deff37bfa0b3b28.jpg",Barcelona TV
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/9268.png",Liverpool TV
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/31596/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://tricolor-38.ru/KANALY_3/Eurosport-1-HD.png",Eurosport 1 HD
 https://s7.iptv-24.net/1439/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://tricolor-38.ru/KANALY_3/Eurosport_2_HD.png",Eurosport 2 HD
@@ -2315,10 +2325,10 @@ https://s7.iptv-24.net/1452/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://i.imgur.com/ujS6mMo.png",ТВ Спорт
 http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Sport_TV 🏆", Волейбол
-
-#EXTINF:-1 tvg-id="451" tvg-logo="http://tv.kubtel.ru/tv_icon/MirBasket.png" group-title="Sport_TV 🏆",Мир Баскетбола
-
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/11428.png",Волейбол HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/31920/index.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/4629.png",Мир Баскетбола
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/10033/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Viasat Sport
 https://s7.iptv-24.net/1229/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://a21network.ru/wp-content/uploads/2022/02/a21_live.jpg",A21 Network
@@ -2347,8 +2357,8 @@ http://cdntv.online/high/kf28bzwndi/381.m3u8
 
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/epg/5028.png?v1743766761", FintGa 4
 
-#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/epg/icon/extreme-sports.png", Extreme Sports
-
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/2053.png", Extreme Sports
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/9160/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆", Glory Kickboxing
 
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-rec="7" timeshift="7",Maincast кіберспорт
@@ -2369,8 +2379,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlint
 http://bde.online24.pm/play/1889/16419D145D0E706/video.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Мир баскетбола
 
-#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/ico/start-triumf.png", Старт Триумф HD
-
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/9112.png",Старт Триумф HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/16034/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/epg/icon/start.png", Старт HD
 http://cdntv.online/high/kf28bzwndi/58.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Trace Sport Stars
