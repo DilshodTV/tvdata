@@ -269,11 +269,11 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/20061/ind
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/kazakhstan.png",Qazaqstan Sport
 
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://kt.server-img.lfstrm.tv/images/channel_logos/logo_5d385e7355153152ba34f5f2.png",Qazsport HD KZ
-http://cdntv.online/high/kf28bzwndi/1143.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/14032/index.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img/7236.png", Q League HD KZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/20062/index.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://i.postimg.cc/RVZGp3Yg/unnamed.jpg",Setanta Qazaqstan 
-http://cdntv.online/high/kf28bzwndi/1187.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2399/index.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img/7238.png",Setanta Sports 1 KZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/16026/index.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://epg.one/img/7239.png",Setanta Sports 2 HD KZ
@@ -2009,7 +2009,7 @@ http://de1.plist.link:3355/FGfpnUmovVu4444/index.m3u8?token=7LO7cdTWNP71bg9jr81x
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://de1.plist.link/plepg/img/channels/436.png?69c29495ba464", Космический HD
 https://s7.iptv-24.net/1415/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="https://i.postimg.cc/VsbsLgNp/55555.png",Galaxy TV
-http://cdntv.online/high/kf28bzwndi/366.m3u8
+
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Наука HD
 https://s7.iptv-24.net/1248/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="https://i.imgur.com/dYj3XDa.png",Нано
@@ -2060,10 +2060,10 @@ http://hls127.freeott.top:8080/Ocean_TV/video.m3u8
 
 #EXTINF:-1 group-title="Dunyo_TV 🌎",История
 https://s7.iptv-24.net/1266/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="https://iptvx.one/picons/history.png",History HD
-http://cdntv.online/high/kf28bzwndi/987.m3u8
-#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://s06.wsbof.com:8080/streams/h2-hd.png",History 2 HD
-http://cdntv.online/high/kf28bzwndi/986.m3u8
+#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://epg.one/img/1394.png",History HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/231/index.m3u8
+#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://epg.one/img/2356.png",History 2 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2033/index.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎",BOX Stories HD
 
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Viasat History
@@ -2229,26 +2229,32 @@ https://s7.iptv-24.net/1430/tracks-v1a1/mono.m3u8
 
 
 #EXTM3U
-#EXTINF:-1 group-title="Sport_TV 🏆",Матч! HD
-http://cdntv.online/high/kf28bzwndi/48.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/2051.png",Матч! HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/535/index.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/2051.png",Матч ТВ (+2)
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/6012/index.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/2051.png",Матч ТВ (+4)
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/6023/index.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/2051.png",Матч ТВ (+8)
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/6052/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Матч! Планета
 https://s7.iptv-24.net/1243/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Матч! Страна HD
-http://cdntv.online/high/kf28bzwndi/54.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/107/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://assets-iptv2022.cdnvideo.ru/static/channel/172/logo_256_1658736816.png",Матч! Арена HD
-http://cdntv.online/high/kf28bzwndi/47.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/528/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://assets-iptv2022.cdnvideo.ru/static/channel/174/logo_256_1658736842.png",Матч! Игра HD
-http://cdntv.online/high/kf28bzwndi/51.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/529/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://assets-iptv2022.cdnvideo.ru/static/channel/175/logo_256_1658736830.png" ,Матч! Боец HD
-http://cdntv.online/high/kf28bzwndi/50.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/150/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://tricolor-38.ru/KANALY_4/Mathc_premjer.jpg", Матч! Премьер HD
-http://cdntv.online/high/kf28bzwndi/53.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/531/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Матч! Футбол 1 HD
-http://cdntv.online/high/kf28bzwndi/55.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/124/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Матч! Футбол 2 HD
-http://cdntv.online/high/kf28bzwndi/56.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/530/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Матч! Футбол 3 HD
-http://cdntv.online/high/kf28bzwndi/57.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/522/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Setanta Sports 1 HD
 https://s7.iptv-24.net/1263/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Setanta Sports 2 HD
@@ -2333,12 +2339,12 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/31920/ind
 https://s7.iptv-24.net/1229/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://a21network.ru/wp-content/uploads/2022/02/a21_live.jpg",A21 Network
 
-#EXTINF:-1 group-title="Sport_TV 🏆"  tvg-logo="https://assets-iptv2022.cdnvideo.ru/static/channel/10151/logo_256_1658734245.png", Бокс ТВ
-http://cdntv.online/high/kf28bzwndi/44.m3u8
+#EXTINF:-1 group-title="Sport_TV 🏆"  tvg-logo="https://assets-iptv2022.cdnvideo.ru/static/channel/10151/logo_256_1658734245.png",Бокс ТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/870/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",MMA-TV
 https://s7.iptv-24.net/1226/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/ico/ufc.png", UDAR HD
-http://cdntv.online/high/kf28bzwndi/381.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2000/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/epg/5009.png?v1743766814", VIP Sport 1
 
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/epg/5009.png?v1743766814", VIP Sport 2
@@ -2368,11 +2374,11 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/9160/inde
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-rec="7" timeshift="7",Equalympic
 
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/images/ico/xokkejny.png",Хоккей ТВ
-http://cdntv.online/high/kf28bzwndi/1497.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/10039/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.cdntv.online/img/45.png",КХЛ HD Хокей
 https://s7.iptv-24.net/1422/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/46.png" group-title="Sport_TV 🏆",KHL Prime
-http://cdntv.online/high/kf28bzwndi/46.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/19396/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.freevector.com/uploads/vector/preview/13819/FreeVector-Tennis-Vector.jpg" group-title="Sport_TV 🏆",Tennis Channel
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://pptt.fun/epglogo/nologo-2tv.png", Tennis+
@@ -2380,7 +2386,7 @@ http://bde.online24.pm/play/1889/16419D145D0E706/video.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="http://epg.one/img/9112.png",Старт Триумф HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/16034/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆" tvg-logo="https://ip-tv.dev/epg/icon/start.png", Старт HD
-http://cdntv.online/high/kf28bzwndi/58.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2154/index.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Trace Sport Stars
 https://s7.iptv-24.net/1274/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Sport_TV 🏆",Vital Drive
@@ -2588,24 +2594,20 @@ https://edge04.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
 https://s7.iptv-24.net/1019/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://www.cableman.ru/sites/default/files/pervyy_kanal.png", Первый канал (+4)
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
+#EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://www.cableman.ru/sites/default/files/pervyy_kanal.png", Первый канал (+6)
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/6037/index.m3u8
+#EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://www.cableman.ru/sites/default/files/pervyy_kanal.png", Первый канал (+8)
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/6050/index.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://epg.cdntv.online/img/32.png",Россия 1 HD
 https://s7.iptv-24.net/1020/index.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://epg.cdntv.online/img/636.png", Россия 1 (+2)
-http://cdntv.online/high/kf28bzwndi/636.m3u8
-#EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://epg.cdntv.online/img/637.png", Россия 1 (+3)
-http://cdntv.online/high/kf28bzwndi/637.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/6011/index.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://epg.cdntv.online/img/32.png", Россия 1 (+4)
-http://cdntv.online/high/kf28bzwndi/32.m3u8
-#EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://epg.cdntv.online/img/638.png", Россия 1 (+5)
-http://cdntv.online/high/kf28bzwndi/638.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/6022/index.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://epg.cdntv.online/img/639.png", Россия 1 (+6)
-http://cdntv.online/high/kf28bzwndi/639.m3u8
-#EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://epg.cdntv.online/img/640.png", Россия 1 (+7)
-http://cdntv.online/high/kf28bzwndi/640.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/6038/index.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://epg.cdntv.online/img/641.png", Россия 1 (+8)
-http://cdntv.online/high/kf28bzwndi/641.m3u8
-#EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://epg.cdntv.online/img/642.png", Россия 1 (+9)
-http://cdntv.online/high/kf28bzwndi/642.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/6051/index.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Россия Культура
 https://s7.iptv-24.net/1048/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Россия РТР
@@ -2903,7 +2905,7 @@ http://de1.plist.link:3355/FGfpnUmovVu22810/index.m3u8?token=8AqJ8y_ch5_3l2pEaM-
 #EXTINF:-1 tvg-id="perec-int" tvg-logo="https://iptvx.one/picons/perec.png" group-title="Rossiya_TV 🇷🇺" ,Перец
 
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://i.imgur.com/On6ggLe.png",Перец International. 
-http://cdntv.online/low/97zpx2bhuf/1097.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/15227/index.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://de1.plist.link/plepg/img/channels/109.png?69c29495ba529", Че!
 http://de1.plist.link:3355/FGfpnUmovVu3109/index.m3u8?token=2VejxCo_Sezd_9XgsnoN6GvtoGRtWWEu2VnTq4KxvjTn-o9qFQVsDQDCAlSbG_bJ.tg6457680141
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://de1.plist.link/plepg/img/channels/2820.png?69c29495ba529", Че! +7
@@ -4483,50 +4485,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8DNEYEKGDK3SKVGLNPWNEP9Q
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8DNEYEKGDK3SKVGLNPWNEP9Q/20218/index.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="http://epg.one/img2/7911.png",Eye Drive HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8DNEYEKGDK3SKVGLNPWNEP9Q/20219/index.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 1 HD
-http://cdntv.online/low/97zpx2bhuf/2228.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 2 HD
-http://cdntv.online/low/97zpx2bhuf/2232.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 3 HD
-http://cdntv.online/low/97zpx2bhuf/2233.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png", Play-x Кинозал 4 HD
-http://cdntv.online/low/97zpx2bhuf/2234.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 5 HD
-http://cdntv.online/low/97zpx2bhuf/2235.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 6 HD
-http://cdntv.online/low/97zpx2bhuf/2236.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 7 HD
-http://cdntv.online/low/97zpx2bhuf/2237.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 8 HD
-http://cdntv.online/low/97zpx2bhuf/2238.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png", Play-x Кинозал 9 HD
-http://cdntv.online/low/97zpx2bhuf/2239.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 10 HD
-http://cdntv.online/low/97zpx2bhuf/2245.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 11 HD
-http://cdntv.online/low/97zpx2bhuf/2244.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 12 HD
-http://cdntv.online/low/97zpx2bhuf/2240.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 13 HD
-http://cdntv.online/low/97zpx2bhuf/2241.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 14 HD
-http://cdntv.online/low/97zpx2bhuf/2242.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 15 HD
-http://cdntv.online/low/97zpx2bhuf/2243.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 16 HD
-http://cdntv.online/low/97zpx2bhuf/2246.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 17 HD
-http://cdntv.online/low/97zpx2bhuf/2247.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 18 HD
-http://cdntv.online/low/97zpx2bhuf/2248.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 19 HD
-http://cdntv.online/low/97zpx2bhuf/2249.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 20 HD
-http://cdntv.online/low/97zpx2bhuf/2250.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 21 HD
-http://cdntv.online/low/97zpx2bhuf/2251.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/vmp6T6L6/unnamed.png",Play-x Кинозал 22 HD
-http://cdntv.online/low/97zpx2bhuf/2252.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/tJkY4gtF/photo-2026-03-21-20-34-48.jpg",Sc TV Секретные материалы
 
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/tJkY4gtF/photo-2026-03-21-20-34-48.jpg",Sc TV Планета обезьян
@@ -9409,7 +9367,7 @@ http://m.cdntv.online/f/je3pmashtz/4x4_Welcome_Aboard_2019.m3u8
 #EXTINF:-1 tvg-id="no_epg_cinema" group-title="Kofe_TV ☕️" tvg-logo="https://img.razrisyika.ru/kart/20/1200/76229-eralash-32.jpg",Ералаш
 
 #EXTINF:-1 group-title="Kofe_TV ☕️",Анекдот ТВ
-http://cdntv.online/high/kf28bzwndi/469.m3u8
+
 #EXTINF:-1 tvg-id="no_epg_cinema" group-title="Kofe_TV ☕️" tvg-logo="https://s1.afisha.ru/mediastorage/d2/7a/14b61d47e0224a4e92c314b07ad2.jpg",Мистер Бин
 https://lbgo.bozztv.com/07/ushba45/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://i.pinimg.com/736x/7b/24/2c/7b242c9dda311fc05c4ed1347003711c.jpg",Шоу Бенни Хилла
@@ -9534,11 +9492,11 @@ https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/playlist.m3u8
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="https://rus.hls.gd/images/chIcons/3295.png",Спорт ТВ HD
 
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="http://epg.cdntv.online/img/701.png",БелРос
-http://cdntv.online/low/97zpx2bhuf/701.m3u8
+
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾",Гродно+
 
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="https://rus.hls.gd/images/chIcons/3805.png",ТВ-3 Беларусь
-http://cdntv.online/low/97zpx2bhuf/872.m3u8
+
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="https://rus.hls.gd/images/chIcons/3804.png",Plus TV
 
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="https://rus.hls.gd/images/chIcons/3803.png",Скиф HD
@@ -9560,13 +9518,13 @@ http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1 tvg-id="pro-business" tvg-logo="https://iptvx.one/picons/pro-business.png" group-title="Belarus_TV 🇧🇾",Про бизнес
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="http://s06.wsbof.com:8080/streams/ont-by-hd.png",ОНТ HD
-http://cdntv.online/low/97zpx2bhuf/871.m3u8
+
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="http://s06.wsbof.com:8080/streams/rtr-belarus-by-hd.png",РТР Беларусь HD
 
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="http://s06.wsbof.com:8080/streams/ntv-by-hd.png",НТВ Беларусь HD
-http://cdntv.online/low/97zpx2bhuf/779.m3u8
+
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="http://epg.cdntv.online/img/874.png",8 канал Беларусь
-http://cdntv.online/low/97zpx2bhuf/874.m3u8
+
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="http://s06.wsbof.com:8080/streams/belsat-by.png",Белсат HD
 http://de1.plist.link:3355/FGfpnUmovVu8726/index.m3u8?token=By3dnvGist3lMb4UGKdXnXRe8TfiUEfCBi_0LBUEcgNYRbDVX0Os9XT6xVh7EtKt.tg6457680141
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="https://rus.hls.gd/images/chIcons/3810.png", Звязда HD
@@ -9574,11 +9532,11 @@ http://de1.plist.link:3355/FGfpnUmovVu8726/index.m3u8?token=By3dnvGist3lMb4UGKdX
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="https://rus.hls.gd/images/chIcons/3807.png",Светлое TV
 
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="https://rus.hls.gd/images/chIcons/3812.png", Белмуз TV
-http://cdntv.online/low/97zpx2bhuf/2192.m3u8
+
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="http://epg.cdntv.online/img/2193.png", RU TV Беларусь
-http://cdntv.online/low/97zpx2bhuf/2193.m3u8
+
 #EXTINF:-1 group-title="Belarus_TV 🇧🇾" tvg-logo="http://epg.cdntv.online/img/873.png", Первый Музыкальный HD
-http://cdntv.online/low/97zpx2bhuf/873.m3u8
+
 
 
 
