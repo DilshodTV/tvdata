@@ -521,8 +521,10 @@ https://s7.iptv-24.net/1441/tracks-v1a1/mono.m3u8
 https://s7.iptv-24.net/1271/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Multik_TV 🐶",Gulli Girl
 https://s7.iptv-24.net/1445/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Multik_TV 🐶" tvg-logo="https://i.postimg.cc/bJx70Fk8/unnamed.jpg",Мультфильмы
+https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Multik_TV 🐶" tvg-logo="https://tv.pgtrk.com/sites/default/files/show/2017/08/1452598481general_pages_12_January_2016_i32562_masha_i_medved_zasudila_sar.jpg",Маша и Медведь
-https://live20.bozztv.com/giatvplayout7/ushba79/tracks-v1a1/mono.ts.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba79/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Multik_TV 🐶"  tvg-logo="https://static.hdrezka.ac/i/2025/8/13/o6316743c5fbfwx92y17j.jpg",Mister Bin
 https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
 #EXTINF:-1 group-title="Multik_TV 🐶",Уникум
@@ -2849,17 +2851,17 @@ http://de1.plist.link:3355/FGfpnUmovVu02807/index.m3u8?token=8AqJ8y_ch5_3l2pEaM-
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Звезда Плюс
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Красная линия
-http://dmitry-tv.ddns.net/hls/CH_REDLINE.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2147/index.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Ретро Кинопанорама
-https://live20.bozztv.com/giatvplayout7/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Ретро Мотор
-https://live20.bozztv.com/giatvplayout7/ushba-rvisionmotor/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmotor/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Ретровицион
-https://live20.bozztv.com/giatvplayout7/ushba-rvision/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Ретровицион Movies
-https://lbgo.bozztv.com/07/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Ретровицион Classic
-https://lbgo.bozztv.com/07/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Военный
 
 #EXTINF:-1 tvg-id="353" tvg-logo="http://tv.kubtel.ru/tv_icon/MosfilmHD.png" group-title="Rossiya_TV 🇷🇺",Мосфильм. Золотая коллекция
@@ -3552,9 +3554,9 @@ https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/tracks-v1a1/mo
 
 #EXTM3U
 #EXTINF:-1 group-title="KINO_TV 📺"  tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/60feca35006979.56e697726b80f.png",Кино ТВ HD
-http://185.46.16.239:8000/Kino_TV
+http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺",Еврокино
-http://185.46.16.239:8000/Yevrokino
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/549/index.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="http://rafail1982.uz/logo/Cinema HD.png",Cinema
 https://s7.iptv-24.net/1227/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/1539678907_10_16_2018-q-500x500.jpeg",Родное Кино
@@ -3576,7 +3578,7 @@ https://s7.iptv-24.net/1057/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/1539678567_10_16_2018-q-500x500.jpeg",Кинохит
 https://s7.iptv-24.net/1055/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="http://de1.plist.link/plepg/img/channels/652.png?69c29495ba022",Киноужас HD
-
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/1539678189_10_16_2018-q-500x500.jpeg",Киносвидание
 https://s7.iptv-24.net/1203/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/2020/07/20//40ed58c9ef1929111e06f15b29652e87-q-500x500.jpeg",Киносемья
@@ -4548,57 +4550,34 @@ http://kinowalk.hopto.org/topmomentlive_live
 
 
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 1
-https://lbgo.bozztv.com/07/ushba82/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba82/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 2
-https://lbgo.bozztv.com/07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 3
-https://lbgo.bozztv.com/07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 4
-https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 5
-https://lbgo.bozztv.com/07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 6
-https://lbgo.bozztv.com/07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 7
-https://lbgo.bozztv.com/07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 8
-https://lbgo.bozztv.com/07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 9
-https://lbgo.bozztv.com/07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 10
-https://lbgo.bozztv.com/07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 11
-https://lbgo.bozztv.com/07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 12
-https://lbgo.bozztv.com/07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 13
-https://lbgo.bozztv.com/07/ushba64/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 14
-https://lbgo.bozztv.com/07/ushba65/index.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 15
-https://live20.bozztv.com/giatvplayout7/ushba64/index.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 16
-https://live20.bozztv.com/giatvplayout7/ushba56/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 17
-https://live20.bozztv.com/giatvplayout7/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 18
-https://live20.bozztv.com/giatvplayout7/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 19
-https://live20.bozztv.com/giatvplayout7/ushba65/index.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 20
-https://live20.bozztv.com/giatvplayout7/ushba-rfilrms-b/index.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 21
-https://live20.bozztv.com/giatvplayout7/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 22
-https://live20.bozztv.com/giatvplayout7/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 23
-https://live20.bozztv.com/giatvplayout7/ushba-rfilrms-b/index.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 24
-https://live20.bozztv.com/giatvplayout7/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 25
-https://live20.bozztv.com/giatvplayout7/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://4pda.to/s/qirteHa7cwEj66EJ91Urz1qy0XsrxpYFp7DB.png",Кинозалы 26
-https://live20.bozztv.com/giatvplayout7/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8
+
 
 
 
@@ -9364,16 +9343,18 @@ http://m.cdntv.online/f/je3pmashtz/4x4_Welcome_Aboard_2019.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" group-title="Kofe_TV ☕️" tvg-logo="https://cf2.ppt-online.org/files2/slide/q/QawGdDELZ6zF4AUJkR9iCylu1jvxHKWM50NoSYtsc/slide-0.jpg",Документалка 5
 
-#EXTINF:-1 tvg-id="no_epg_cinema" group-title="Kofe_TV ☕️" tvg-logo="https://img.razrisyika.ru/kart/20/1200/76229-eralash-32.jpg",Ералаш
-
 #EXTINF:-1 group-title="Kofe_TV ☕️",Анекдот ТВ
 
 #EXTINF:-1 tvg-id="no_epg_cinema" group-title="Kofe_TV ☕️" tvg-logo="https://s1.afisha.ru/mediastorage/d2/7a/14b61d47e0224a4e92c314b07ad2.jpg",Мистер Бин
-https://lbgo.bozztv.com/07/ushba45/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://i.pinimg.com/736x/7b/24/2c/7b242c9dda311fc05c4ed1347003711c.jpg",Шоу Бенни Хилла
-https://lbgo.bozztv.com/07/ushba62/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba62/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://media.myshows.me/shows/normal/b/f9/bf93558f93a7b2a2eeb606bd8c46dd94.jpg",Осторожно Модерн
-http://kinowalk.hopto.org/ostorozhnomodern2_live
+
+#EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="http://epg.one/img/4775.png",StrahTV Ералаш HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/11058/index.m3u8
+#EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="http://epg.one/img/7595.png",VF Ералаш
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/14163/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-id="6151" tvg-logo="http://epg.one/img2/6151.png" tvg-rec="0",VF СашаТаня
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/17008/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-id="6153" tvg-logo="http://epg.one/img2/6153.png" tvg-rec="0",VF Наша Раша
@@ -9395,50 +9376,44 @@ http://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://previews.123rf.com/images/seamartini/seamartini1610/seamartini161000486/64252995-classic-music-isolated-icon-of-violin-with-bows-framed-by-ribbon-banner-and-stars-musical-concert.jpg",Выставка классического искусства
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 group-title="Kofe_TV ☕️",Цирк канал
-https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-67642f277c5e3b38af72dcdb.m3u8
+
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://liveam.tv/assets/images/2018/tanci-2018.jpg",Танцы 1
-https://live20.bozztv.com/giatvplayout7/ushba55/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba98/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://liveam.tv/assets/images/2018/tanci-2018.jpg",Танцы 2
-https://live20.bozztv.com/giatvplayout7/ushba46/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba97/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://liveam.tv/assets/images/2018/tanci-2018.jpg",Танцы 3
-
+https://rpn3.bozztv.com/dvrfl07/ushba56/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://liveam.tv/assets/images/2018/tanci-2018.jpg",Танцы 4
-
+https://rpn3.bozztv.com/dvrfl07/ushba55/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://liveam.tv/assets/images/2018/tanci-2018.jpg",Танцы 5
 
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://liveam.tv/assets/images/2018/tanci-2018.jpg",Танец ТВ
 https://efirtanectv-hls.cdnvideo.ru/hls/61c641b176face0001223636/1080p.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://i.ytimg.com/vi/Tur6ag44Hr8/maxresdefault.jpg",Gags Network
-http://hls127.freeott.top:8080/Gagsnetwork/mono.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/14024/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://i.ytimg.com/vi/Tur6ag44Hr8/maxresdefault.jpg",Gags Network 2
 
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 1
-https://live20.bozztv.com/giatvplayout7/ushba-t8/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-t8/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 2
-https://live20.bozztv.com/giatvplayout7/ushba-m7/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-m6/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 3
-https://live20.bozztv.com/giatvplayout7/ushba-m9/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-m7/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 4
-https://live20.bozztv.com/giatvplayout7/ushba-t2/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-m8/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 5
-https://live20.bozztv.com/giatvplayout7/ushba-mafia/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-m9/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 6
-https://live20.bozztv.com/giatvplayout7/ushba67/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-m1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 7
-https://live20.bozztv.com/giatvplayout7/ushba-t3/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba93/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 8
-https://live20.bozztv.com/giatvplayout7/ushba-aivideo/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-aivideo/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 9
-https://lbgo.bozztv.com/07/ushba-m1/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-m4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 10
-https://live20.bozztv.com/giatvplayout7/ushba-m3/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-mafia/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 11
-https://live20.bozztv.com/giatvplayout7/ushba-monj/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 12
-https://lbgo.bozztv.com/07/ushba-m6/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 13
-https://lbgo.bozztv.com/07/ushba-m8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://imgcdn.stablediffusionweb.com/2024/9/23/d96ad22a-17b4-421a-881d-d1a1002f3935.jpg",Мода 14
 http://59ec5453559f0.streamlock.net:1935/JennyLive/JennyLive/playlist.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://iconape.com/wp-content/png_logo_vector/fashion-tv.png",Fashion Channel
 https://s7.iptv-24.net/1053/tracks-v1a1/mono.m3u8
@@ -9449,7 +9424,7 @@ http://cdn.wfc.tv/cdn/stream-eng-1080p.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️",FASHION ONE
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://toplogos.ru/images/logo-tiktok.png",Тик Ток
-https://live20.bozztv.com/giatvplayout7/ushba61/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba61/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://toplogos.ru/images/logo-tiktok.png",Тик Ток 2
 
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="http://rafail1982.uz/logo/camera.png",Аэропорт Дюссельдорфа 4
@@ -9457,11 +9432,9 @@ http://stream-5gw.1000eyes.de/cupertino/dus1ba9.stream/playlist.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="http://rafail1982.uz/logo/camera.png",Аэропорт Дюссельдорфа 5
 http://stream-5gw.1000eyes.de:1935/cupertino/dused0c.stream/playlist.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://goodgame.ru/files/avatars/av_334622_zJV1.jpg",Gameplay 🎮трейлеры
-
+https://rpn3.bozztv.com/dvrfl07/ushba44/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://goodgame.ru/files/avatars/av_334622_zJV1.jpg",PartizaNka tv
 
-#EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://kinowalk.hopto.org/web/image/197/128x128?unique=2026-02-21%2020:43:54.719669&access_token=986de50c-3a7a-4798-a1db-19f4161c0b9d",PrizraK PlaY HD
-http://kinowalk.hopto.org/vampiro1965_live
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://goodgame.ru/files/avatars/av_334622_zJV1.jpg",Эра VHS
 
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="https://i.pinimg.com/474x/3a/40/6f/3a406f84c92551699149b64d291c28cd.jpg",E TV
@@ -11067,7 +11040,7 @@ http://iptv.prosto.tv:7000/ch346/video.m3u8
 #EXTINF:-1 group-title="RELAX 🏝/🍹" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00544.jpg",Железная дорога
 http://iptv.prosto.tv:7000/ch348/video.m3u8
 #EXTINF:-1 group-title="RELAX 🏝/🍹",Канал деревенской кулинарии
-https://live20.bozztv.com/giatvplayout7/ushba-t10/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 group-title="RELAX 🏝/🍹" tvg-logo="https://img.prosto.tv/storage/channel/backdrop/ch00580.jpg",Парк
 http://iptv.prosto.tv:7000/ch350/video.m3u8
 #EXTINF:-1 group-title="RELAX 🏝/🍹" tvg-logo="http://de1.plist.link/plepg/img/channels/1235.png?69c29495ba529", MM Relax HD
@@ -11111,7 +11084,7 @@ http://rtmp.one.by:1300
 #EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://iptvx.one/picons/magic-tv-bg.png",Magic TV
 https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 group-title="Muzika 🎙/🎸", India Muzic
-https://live20.bozztv.com/giatvplayout7/ushba-t4/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 group-title="Muzika 🎙/🎸",VF Музыкальный ресторан
 https://rpn3.bozztv.com/dvrfl07/ushba57/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-id="2353" tvg-logo="http://epg.it999.ru/img/2353.png" tvg-rec="3",Vostok TV
@@ -11146,8 +11119,30 @@ http://de1.plist.link:3355/FGfpnUmovVu3661/index.m3u8?token=0QsngQROEYTuEjj4tWrK
 
 #EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.ytimg.com/vi/K7WeOfU-gX4/maxresdefault.jpg",Russischer Jahrmarkt
 https://api.alpaca.t62a.com/hls/9104/stream0.m3u8
-#EXTINF:-1 group-title="Muzika 🎙/🎸",Muzika 1
-https://live20.bozztv.com/giatvplayout7/ushba-t5/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/BvscLYSy/music-tv-0.jpg",Музыка 1
+https://rpn3.bozztv.com/dvrfl07/ushba-t1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/BvscLYSy/music-tv-0.jpg",Музыка 2
+https://rpn3.bozztv.com/dvrfl07/ushba-t2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/BvscLYSy/music-tv-0.jpg",Музыка 3
+https://rpn3.bozztv.com/dvrfl07/ushba-t3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/BvscLYSy/music-tv-0.jpg",Музыка 4
+https://rpn3.bozztv.com/dvrfl07/ushba-t4/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/BvscLYSy/music-tv-0.jpg",Музыка 6
+https://rpn3.bozztv.com/dvrfl07/ushba-monj/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/BvscLYSy/music-tv-0.jpg",Музыка 7
+https://rpn3.bozztv.com/dvrfl07/ushba-m3/index.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/BvscLYSy/music-tv-0.jpg",Музыка 8
+https://rpn3.bozztv.com/dvrfl07/ushba66/index.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/BvscLYSy/music-tv-0.jpg",Музыка 9
+https://rpn3.bozztv.com/dvrfl07/ushba-RogerWaters/index.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/BvscLYSy/music-tv-0.jpg",Музыка 10
+https://rpn3.bozztv.com/dvrfl07/ushba-t5/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/BvscLYSy/music-tv-0.jpg",Музыка 11
+https://rpn3.bozztv.com/dvrfl07/ushba-m2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/XJPC8QWG/Blues.jpg" ,Blues Music
+https://rpn3.bozztv.com/dvrfl07/ushba0/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/htnpTPMb/channels4-profile.jpg" ,Midnight Lust Music
+https://rpn3.bozztv.com/dvrfl07/ushba-midnightlustmusic/index.m3u8
 #EXTINF:-1 group-title="Muzika 🎙/🎸",Inrating
 
 #EXTINF:-1 group-title="Muzika 🎙/🎸",Live Музыка
@@ -11169,7 +11164,7 @@ http://eu.live.skyfolk.mk/live.m3u8
 #EXTINF:-1 group-title="Muzika 🎙/🎸",Kronehit
 http://dmitry-tv.ddns.net/hls/CH_KRONEHIT.m3u8
 #EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://i.postimg.cc/3Jg421y4/1.jpg" ,Midnight Lust Music
-https://live20.bozztv.com/giatvplayout7/ushba-midnightlustmusic/index.m3u8
+
 #EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="http://epg.it999.ru/img/5606.png",Fresh music HD
 
 #EXTINF:-1 group-title="Muzika 🎙/🎸" tvg-logo="https://m.media-amazon.com/images/I/81YiF4oZOHL.png",Company TV
