@@ -2027,7 +2027,7 @@ https://s1.tv-nano.com/Nano_rec/video.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Da Vinci
 https://s7.iptv-24.net/1231/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Epic HD
-
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2054/index.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="https://iptvx.one/picons/lapki-live.png",Лапки Live
 
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Домашние животные 
@@ -2036,7 +2036,7 @@ https://s7.iptv-24.net/1426/tracks-v1a1/mono.m3u8
 http://194.143.148.28:8080/Mir24/index.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Живи Активно HD
 https://s7.iptv-24.net/1405/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Dunyo_TV 🌎",Живи спорт
+#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="https://i.postimg.cc/LsybRYLX/channels4-profile-(1).jpg",Живи спорт
 https://s7.iptv-24.net/1419/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://de1.plist.link/plepg/img/channels/664.png?69c29495ba464", Мир Вокруг HD
 http://de1.plist.link:3355/FGfpnUmovVu5664/index.m3u8?token=7LO7cdTWNP71bg9jr81xWD0GkNQUlLtxvGAtuF3f3MKPsTvNVfuSX4LmH_hRnWE9.tg6457680141
@@ -2059,7 +2059,7 @@ http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
 #EXTINF:-1 tvg-id="neizvestnaya-rosia" tvg-logo="https://iptvx.one/picons/neizvestnaya-rosia.png" group-title="Dunyo_TV 🌎" ,Неизвестная Россия
 https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Ocean TV
-http://hls127.freeott.top:8080/Ocean_TV/video.m3u8
+
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://portal.wisp.cat/stalker_portal/misc/logos/544.png",Sea TV
 
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://portal.wisp.cat/stalker_portal/misc/logos/1724.png",Wness
@@ -2092,12 +2092,18 @@ http://de1.plist.link:3355/FGfpnUmovVu7434/index.m3u8?token=7LO7cdTWNP71bg9jr81x
 http://dmitry-tv.ddns.net/hls/CH_CGTN_DOCUMENTARYHD720.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-rec="7" timeshift="7",Explorers
 
+#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://epg.one/img/6125.png",VF Стройка
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/16139/index.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-rec="7" timeshift="7",Travel XP
 
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Travel HD
 
-#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="https://i.imgur.com/AlpdXC4.png",Travel+Adventure 
-
+#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="https://i.imgur.com/AlpdXC4.png",Travel+Adventure
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/32097/index.m3u8
+#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://epg.one/img/8814.png",Yosso TV Travel
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/31619/index.m3u8
+#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://epg.one/img/6213.png",Z!Travel HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/17063/index.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="https://i.ibb.co/9WNfkX3/image-2024-10-07-T053732-639.png",Югра Травел
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_TRAVEL/variant.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://rafail1982.uz/logo/Глазами туриста HD.png",Глазами туриста 
@@ -2112,8 +2118,8 @@ http://de1.plist.link:3355/FGfpnUmovVu02795/index.m3u8?token=7LO7cdTWNP71bg9jr81
 http://de1.plist.link:3355/FGfpnUmovVu2075/index.m3u8?token=2VejxCo_Sezd_9XgsnoN6NLJ3IHQe45JUIVDXg1nAtYi8tFIRcGAai1i92SDPVFx.tg6457680141
 #EXTINF:-1 group-title="Dunyo_TV 🌎",English Class HD
 
-#EXTINF:-1 group-title="Dunyo_TV 🌎",Зоо ТВ
-
+#EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://epg.one/img/2431.png",Зоо ТВ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/2100/index.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Зоопарк
 https://s7.iptv-24.net/1417/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎",HD Life
@@ -4514,7 +4520,8 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/20219/ind
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/tJkY4gtF/photo-2026-03-21-20-34-48.jpg",Sc TV Kolombo
 
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="https://i.postimg.cc/tJkY4gtF/photo-2026-03-21-20-34-48.jpg",Sc TV Эпидемия
-
+#EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="http://epg.one/img/11720.png",Легенда HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/32245/index.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="http://epg.one/img/4466.png",KinoJam 1 HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/7260/index.m3u8
 #EXTINF:-1 group-title="KINO_TV 📺" tvg-logo="http://epg.one/img/4467.png",Kinojam 2 HD
@@ -9345,6 +9352,10 @@ https://rpn3.bozztv.com/dvrfl07/ushba62/tracks-v1a1/mono.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/11058/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="http://epg.one/img/7595.png",VF Ералаш
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/14163/index.m3u8
+#EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="http://epg.one/img/9232.png",VF Маски Шоу
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/31556/index.m3u8
+#EXTINF:-1 group-title="Kofe_TV ☕️" tvg-logo="http://epg.one/img/9233.png",VF Каламбур
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/31557/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-id="6151" tvg-logo="http://epg.one/img2/6151.png" tvg-rec="0",VF СашаТаня
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/17008/index.m3u8
 #EXTINF:-1 group-title="Kofe_TV ☕️" tvg-id="6153" tvg-logo="http://epg.one/img2/6153.png" tvg-rec="0",VF Наша Раша
