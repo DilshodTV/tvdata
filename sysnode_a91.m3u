@@ -252,6 +252,10 @@ http://213.109.64.248:8086/0.m3u8
 https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://i.postimg.cc/T1PT1dqh/IMG-20260418-185205-100.jpg", Регион ТВ KG
 http://31.192.249.68:8080/0.m3u8
+#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783089596/itu0anr8pvqkzxcv6xgi.png",Любимый KG
+https://kgtv.online/live/lyubimyy/playlist.m3u8
+#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783090383/ta9knwgz0vaci5npru8z.png",CineMax KG
+https://kgtv.online/live/68hyrm08nq/playlist.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1764231538/hpxhp14ek1agcsimlsuk.png",Nur TV KG
 http://146.120.213.172:8086/0.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/v1764115181/cuwgu27lu4alxv5gifi5.jpg",MTV Live KG
@@ -288,20 +292,20 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/77SW4ZBHYYUFSG/16025/ind
 
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://iptvx.one/picons/q-live4-kz.png",Q Live 4 HD
 
-#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://static10.tgstat.ru/channels/_0/e3/e37c210dbaddb74d93175ab3300ff697.jpg",Мамонт ТВ [HD]
+#EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://static10.tgstat.ru/channels/_0/e3/e37c210dbaddb74d93175ab3300ff697.jpg",Мамонт ТВ HD
 http://live-saha.cdnvideo.ru/saha/mamont/playlist.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://avatars.mds.yandex.net/i?id=b0d3635ca39fcc4aeff44755a93a477db69cb932-11520084-images-thumbs&n=13", TMedia 
 http://92.62.68.29:8086/0.m3u8
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="https://www.yelo.com.kg/img/kg/g/_1658334572-56-.jpg", Ош ТВ KG
 http://212.42.117.34:8080/hls/OshTV.m3u8
-#EXTINF:0 group-title="Kazakistan_TV 🇰🇿"  tvg-id="balastan" tvg-logo="http://cdn.server-iptv.live/logo/tv/balastan.png",Баластан
-
-#EXTINF:0 group-title="Kazakistan_TV 🇰🇿"  tvg-id="madanyat" tvg-logo="http://cdn.server-iptv.live/logo/tv/madanyat.png",КТРК Маданият KG
-
-#EXTINF:0 group-title="Kazakistan_TV 🇰🇿"  tvg-id="ktrk-muzyka" tvg-logo="http://cdn.server-iptv.live/logo/tv/ktrk-muzyka.png",КТРК Музыка KG
-
-#EXTINF:0 group-title="Kazakistan_TV 🇰🇿"  tvg-id="ala-too-24" tvg-logo="http://cdn.server-iptv.live/logo/tv/ala-too-24.png",Ала-Тоо 24
-
+#EXTINF:0 group-title="Kazakistan_TV 🇰🇿"  tvg-id="balastan" tvg-logo="http://cdn.server-iptv.live/logo/tv/balastan.png",УТРК Баластан KG
+https://kgtv.online/live/utrk/chunklist_w1037221610.m3u8
+#EXTINF:0 group-title="Kazakistan_TV 🇰🇿"  tvg-id="madanyat" tvg-logo="http://cdn.server-iptv.live/logo/tv/madanyat.png",УТРК Маданият KG
+https://kgtv.online/live/madaniyat/chunklist_w631758037.m3u8
+#EXTINF:0 group-title="Kazakistan_TV 🇰🇿"  tvg-id="ktrk-muzyka" tvg-logo="http://cdn.server-iptv.live/logo/tv/ktrk-muzyka.png",УТРК Музыка KG
+https://kgtv.online/live/muzyka/chunklist_w952237967.m3u8
+#EXTINF:0 group-title="Kazakistan_TV 🇰🇿"  tvg-id="ala-too-24" tvg-logo="http://cdn.server-iptv.live/logo/tv/ala-too-24.png",Ала-Тоо 24 KG
+https://kgtv.online/live/alatoo24/chunklist_w1210136565.m3u8
 #EXTINF:0 group-title="Kazakistan_TV 🇰🇿"  tvg-id="utrk" tvg-logo="http://cdn.server-iptv.live/logo/tv/utrk.png",УТРК HD KG
 
 #EXTINF:-1 group-title="Kazakistan_TV 🇰🇿" tvg-logo="http://hls.gd/images/chIcons/3885.png", УТРК ОШ KG
@@ -2093,7 +2097,7 @@ http://dmitry-tv.ddns.net/hls/CH_CGTN_DOCUMENTARYHD720.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Travel HD
 
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="https://i.imgur.com/AlpdXC4.png",Travel+Adventure 
-http://dmi3y-tv.online/hls/CH_TRAVELPLUSADVENTURE.m3u8
+
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="https://i.ibb.co/9WNfkX3/image-2024-10-07-T053732-639.png",Югра Травел
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_TRAVEL/variant.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-logo="http://rafail1982.uz/logo/Глазами туриста HD.png",Глазами туриста 
@@ -2117,7 +2121,7 @@ https://s7.iptv-24.net/1222/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎",Точка Отрыва
 https://s7.iptv-24.net/1031/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Dunyo_TV 🌎",ТОЧКА РФ HD
-http://dmi3y-tv.online/hls/CH_TOCHKA_RFHD.m3u8
+
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-rec="7" timeshift="7",Чемодан ТВ
 
 #EXTINF:-1 group-title="Dunyo_TV 🌎" tvg-rec="7" timeshift="7",Фронт
@@ -2803,7 +2807,7 @@ http://de1.plist.link:3355/FGfpnUmovVu8411/index.m3u8?token=hjOF3_7BKVCl-sF4bGzX
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://af-play.com/storage/images/pack_logos/cc2fef6085094bae4d2b1a435a356ab3.png",ТВ3 (+7)
 http://de1.plist.link:3355/FGfpnUmovVu62816/index.m3u8?token=hjOF3_7BKVCl-sF4bGzXxJymtQbgJu4Cpc4LsrVS9ecjM3R1_Si-Rn-HsDTDNA3P.tg6457680141
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://iptvx.one/picons/tv3-int.png",ТВ3 International
-http://dmi3y-tv.online/hls/T2/CH_TV3_INTERNATIONAL.m3u8
+
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/REN_TV_logo_2015.svg/500px-REN_TV_logo_2015.svg.png",Рен ТВ
 http://185.46.16.239:8000/REN_TV
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",РЕН ТВ (+2)
@@ -2815,11 +2819,9 @@ http://de1.plist.link:3355/FGfpnUmovVu0401/index.m3u8?token=8AqJ8y_ch5_3l2pEaM-d
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",РЕН ТВ (+7)
 http://de1.plist.link:3355/FGfpnUmovVu32809/index.m3u8?token=8AqJ8y_ch5_3l2pEaM-dP5n-wE4WQEbYxFhDL21ibf97RyYm-jwl7JRwSlXfw_VR.tg6457680141
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://i.imgur.com/gBjk9oF.png",РЕН ТВ International
-http://dmi3y-tv.online/hls/T2/CH_RENTV_INTERNATIONAL.m3u8
+
 #EXTINF:-1 tvg-id="super" tvg-logo="https://iptvx.one/picons/subbota.png" group-title="Rossiya_TV 🇷🇺" ,Суббота
 http://217.114.191.150/Subbota/index.m3u8
-#EXTINF:-1 tvg-id="super" tvg-logo="https://iptvx.one/picons/subbota.png" group-title="Rossiya_TV 🇷🇺" ,Суббота (+2)
-http://bjoris.rostelekom.xyz/iptv/BUR3EZXNE9W9F77ZFKG5KZRE/826/index.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="http://de1.plist.link/plepg/img/channels/2815.png?69c29495ba529", Суббота! (+7)
 http://de1.plist.link:3355/FGfpnUmovVu72815/index.m3u8?token=2VejxCo_Sezd_9XgsnoN6F3Qv0EJd5zlqrer3BRNnFckyCr3YbRDnzNSwEzEPrp_.tg6457680141
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://i.imgur.com/QgcMEzn.png",Танцуй!
@@ -2830,6 +2832,8 @@ https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/0.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",365 Дней HD
 https://s7.iptv-24.net/1242/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Арсенал HD
+https://s7.iptv-24.net/1414/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Ретро ТВ
 https://s7.iptv-24.net/1047/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://i.imgur.com/QDqDQzt.png",Москва. Доверие
@@ -2992,8 +2996,6 @@ https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 https://sitv.ru/hls/stv1024.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://sitv.ru/img/tvprogram/86.jpg",С86 Сургут HD
 https://sitv.ru/hls/s86512.m3u8
-#EXTINF:-1 group-title="Rossiya_TV 🇷🇺",Арсенал HD
-https://s7.iptv-24.net/1414/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://i.ibb.co/hmj9Hk9/resize-58.png",Глазов 24
 https://yellow.garant.tv/glazov24/stream.m3u8
 #EXTINF:-1 group-title="Rossiya_TV 🇷🇺" tvg-logo="https://iptvx.one/picons/rt-doc.png",RTД HD
@@ -10573,6 +10575,8 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-rialto-sams
 https://dgx2snzx175pa.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/STIRR-MuxIP-CrimeFlix/391.m3u8
 #EXTINF:-1 group-title="Amerika_TV 🇺🇸",AMC+ kino
 https://bcovlive-a.akamaihd.net/ba853de442c140b7b3dc020001597c0a/us-east-1/6245817279001/playlist.m3u8
+#EXTINF:-1 group-title="Amerika_TV 🇺🇸" tvg-logo="https://epg.iptvx.one/picons/horrortv.png",Horror TV
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/93dc292b-cbcf-4988-ab97-94feced4c14b/manifest.m3u8
 #EXTINF:-1 group-title="Amerika_TV 🇺🇸",Beto TV kino
 http://content.jwplatform.com/manifests/vM7nH0Kl.m3u8
 #EXTINF:-1 group-title="Amerika_TV 🇺🇸",Beach TV
@@ -10885,6 +10889,8 @@ https://player.mslivestream.net/telugu/5d076e5c3d34cb8bb08e54a4bb7e223e.sdp/play
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
 #EXTINF:-1 group-title="India_TV 🇮🇳",Channel Y
 http://cdn19.live247stream.com/channely/tv/playlist.m3u8
+#EXTINF:-1 group-title="India_TV 🇮🇳" tvg-logo="https://iptvx.one/picons/angel-tv.png",Angel TV
+https://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8
 #EXTINF:-1 group-title="India_TV 🇮🇳" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MTV/images/LOGO_HD/image.png",MTV (India) HD
 http://51.75.127.199:3141/mtvhd/index.m3u8
 
@@ -10920,6 +10926,8 @@ https://cloudvideo.servers10.com:8081/impactotv/index.m3u8
 https://cloudvideo.servers10.com:8081/8070/index.m3u8
 #EXTINF:-1 group-title="Afrika 🇿🇦" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/654228e5b5.jpg",Soweto TV 
 https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8
+#EXTINF:-1 group-title="Afrika 🇿🇦" tvg-logo="https://iptvx.one/picons/galaxy-tv.png",Galaxy TV
+https://livestream.galaxytv.ug/jikonkone/chunklist_w518448902.m3u8
 #EXTINF:-1 group-title="Afrika 🇿🇦",ТВ Африка
 https://tls-cl.cdnz.cl/televida/live/playlist.m3u8
 #EXTINF:-1 group-title="Afrika 🇿🇦",BBlack Africa
